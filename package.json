@@ -1,0 +1,1 @@
+{"description":"Zeeko Media AI video service page with an AI Connect chat that answers from the site's own MCP server. Built with TensorPass AI Connect.","engines":{"node":">=20"},"license":"Apache-2.0","name":"zeeko-media-aiconnect-demo","private":true,"scripts":{"start":"node server.mjs","test":"node --test catalog.test.mjs server.test.mjs"},"type":"module","version":"0.1.0"}
